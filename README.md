@@ -5,6 +5,20 @@
 ### ABOUT
 This is a bunch of svg files that you can put into https://sites.google.com/view/jslinkmaker/linkmaker-v3?authuser=0and make millions of links for a bunch of different proxies!
 
+### MENU
+Open **[index.svg](index.svg)** for a searchable menu of every SVG in this repo.
+
+The old batch publisher that used to be `index.svg` is now **[publisher.svg](publisher.svg)**.
+
+### NEW
+- **[cherri.svg](cherri.svg)** - Cherri
+- **[fern.svg](fern.svg)** - Fern
+- **[studyhub.svg](studyhub.svg)** - StudyHub
+- **[achroma.svg](achroma.svg)** - Achroma
+- **[void.svg](void.svg)** - Void
+
+`fynubg.svg` was recovered from a truncated copy. It now opens with every game that could be fully recovered.
+
 ### CONTACTS
 Feels free to contact us to report an issue or request a new svg. We are happy to help!
 
